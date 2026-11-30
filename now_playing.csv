@@ -18813,3 +18813,6 @@ request_id,request_time,dcs_output_version,station_call_sign,program_type,media_
 01a22b70-26bc-71e4-95f3-5c27d444c690,2026-11-30T07:51:39.964083+00:00,2,KCPR1,PGM,AUD,Sweet Time,Dutch Interior,,,221,,,,2026-11-30 07:50:48+00:00,,16,30,False
 01a22b72-e94e-7153-9ece-fde732a2bb9e,2026-11-30T07:54:40.848015+00:00,2,KCPR1,PGM,AUD,Veto,Sohn,Tremors,https://cdnrf.securenetsystems.net/file_radio/album_art/c/1/5/51c4fbwZEGL.jpg,234,,,,2026-11-30 07:54:24+00:00,,5,30,False
 01a22b76-9584-7432-8abe-4d68b316de80,2026-11-30T07:58:41.540870+00:00,2,KCPR1,PGM,AUD,safe,camoufly,,,161,,,,2026-11-30 07:58:01+00:00,,5,30,False
+01a22b78-6d9a-773d-ac2c-8d62ccbaf95e,2026-11-30T08:00:42.394887+00:00,2,KCPR1,PGM,AUD,KCPR Cal Poly Radio.  Where Different Matters.,,,,0,,,,2026-11-30 08:00:38+00:00,,14985,30,True
+01a22b79-58b2-7445-9fc1-f69b6ec7ba11,2026-11-30T08:01:42.578615+00:00,2,KCPR1,PGM,AUD,Democracy Now,Pacifica,,,180,,,,2026-11-30 08:01:07+00:00,,20,30,False
+01a22b7c-1a06-74c5-ab56-8426b33a7434,2026-11-30T08:04:43.142608+00:00,2,KCPR1,PGM,AUD,KCPR Cal Poly Radio.  Where Different Matters.,,,,0,,,,2026-11-30 08:04:01+00:00,,14985,30,True
