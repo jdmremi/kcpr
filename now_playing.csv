@@ -19160,3 +19160,5 @@ request_id,request_time,dcs_output_version,station_call_sign,program_type,media_
 01a22fbc-14b9-72d6-b131-8d1bdc1593f3,2026-12-01T03:53:04.953444+00:00,2,KCPR1,PGM,AUD,KCPR Cal Poly Radio.  Where Different Matters.,,,,0,,,,2026-12-01 03:52:54+00:00,,14833,30,True
 01a22fbc-ffb8-7687-ac23-0d335e23753f,2026-12-01T03:54:05.112562+00:00,2,KCPR1,PGM,AUD,KCPR Cal Poly Radio.  Where Different Matters.,,,,0,,,,2026-12-01 03:53:54+00:00,,14836,30,True
 01a22fbd-ea5c-753a-9a33-036e35eb388c,2026-12-01T03:55:05.180842+00:00,2,KCPR1,PGM,AUD,That Place In Time,Tapeworms,,,333,,,,2026-12-01 03:54:55+00:00,,5,30,False
+01a22fc2-f617-7292-9e6f-d43db75843ad,2026-12-01T04:00:35.863610+00:00,2,KCPR1,PGM,AUD,Club 91 on KCPR Cal Poly Radio,,,https://userimages.metaradio.net/2669f22f01dd/14192/image_2-d955afae3c518708.jpg,0,,,,2026-12-01 04:00:21+00:00,,33,30,False
+01a22fc3-e128-7148-83d0-20f8fb8309d3,2026-12-01T04:01:36.040123+00:00,2,KCPR1,PGM,AUD,KCPR Cal Poly Radio.  Where Different Matters.,,,,0,,,,2026-12-01 04:00:42+00:00,,14839,30,True
