@@ -7,6 +7,7 @@ dependencies:
   - python=3.14
   # needed for jupyter notebooks
   - jupyterlab
+  - ipywidgets
   # data science tools
   - matplotlib
   - pandas
