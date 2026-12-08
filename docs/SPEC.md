@@ -12,6 +12,10 @@
 
 Use short, executable cells with named intermediate DataFrames and visible results. Follow the team's loading and cleaning style and the author's course conventions. Keep the player code separate from the recommender's modeling cells.
 
+### Running the notebooks
+
+From the repository root, enter `nix develop` and select the project's `.mamba/envs/data-science/bin/python` kernel in VS Code or JupyterLab. Run all cells in either notebook. The loading cell prints the local CSV directory or the Git commit used for that run. For the recommender, load a session or rate some songs, then rerun the cells under **Inspect the session**.
+
 ## 2. Shared data preparation
 
 Read `now_playing.csv` into `track_history` and `track_analysis.csv` into `track_analysis`. Use a configured data directory, local project files, or both CSVs from one pinned commit of the clone's local `origin/data` ref. The two notebooks need neither weather nor track metadata. Keep CI and acquisition scripts with the team.
@@ -47,7 +51,7 @@ The cluster rule is $(L_k-D_k)/(L_k+D_k+N_k+1)$. An unseen cluster scores zero. 
 
 Use one policy. Choose the maximum score across unrated tracks and break ties with a seeded NumPy generator. All candidates tie when there are no ratings. Exclude previously rated IDs, including neutral ratings and IDs missing from a new catalog. Record the score and actual model at recommendation time, before receiving feedback.
 
-Use the ipywidgets player with Spotify search links, three rating buttons, a model selector, and Load and Save. Starting fresh uses the **New session** option and an explicit **Load** click. Autosave completed ratings. Each session stores `ratings.json` in its unique session folder and can load older `state.json` histories. Keep compatible pending songs and historical predictions when resuming. Keep private session files out of git.
+Use the ipywidgets player with Spotify search links, three rating buttons, a model selector, and Load and Save. When saved sessions exist, starting fresh uses **New session** and an explicit **Load** click. With an empty session directory, the player shows the first recommendation immediately. Each rating autosaves to `ratings.json` in the session's folder. The player can load older `state.json` histories. It validates saved song identities, ratings, and available scores before switching sessions. Compatible pending songs and historical predictions carry forward. Git ignores new session folders. Saving to the previously committed session updates its tracked ratings file.
 
 ### Session inspection
 
@@ -72,5 +76,7 @@ The evaluation measures agreement with SoundNet on held-out KCPR songs. The feat
 ## 5. Completion and academic requirements
 
 Both notebooks should run from a clean kernel with the project's `data-science` environment. Validate that they use the same clean song table, that the recommender can resume without repeating rated IDs, and that musical-key model selection uses training folds only. Recompute metrics by running the notebook on the current snapshot.
+
+The final clean-kernel run used Python 3.14.10, pandas 3.1.2, and scikit-learn 1.9.1. On the snapshot above, both notebooks produced identical catalog rows. The classifier's split had disjoint track IDs and its confusion matrix accounted for all 597 test songs. The recommender loaded the existing 42-rating session. The regression suite passed with `python -m unittest discover -s tests -v`, including the widget callback and damaged-save checks.
 
 The course permits AI assistance with explicit disclosure in reports and comments in assisted code. Keep assisted-cell comments and the disclosure note in each notebook. The owner should independently explain the analysis and complete the oral demo.
