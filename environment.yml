@@ -10,6 +10,7 @@ dependencies:
   - ipywidgets
   # data science tools
   - matplotlib
+  - seaborn
   - pandas
   - scipy
   - sympy

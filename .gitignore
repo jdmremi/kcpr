@@ -7,3 +7,6 @@ __pycache__/
 #added by Carter
 .mamba
 .vscode
+
+# Local listening sessions
+/sessions/
